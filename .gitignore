@@ -1,0 +1,44 @@
+env/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+
+
+# Ambientes virtuais
+env/
+venv/
+
+# Dados brutos e resultados
+data/
+*.csv
+*.tsv
+*.parquet
+*.hdf5
+*.h5
+
+# Arquivos do Jupyter
+.ipynb_checkpoints/
+
+# Pycache
+__pycache__/
+*.py[cod]
+*.so
+
+# Configurações locais
+.DS_Store
+.env
+*.env
+*.log
+
+# VS Code
+.vscode/
+
+# Arquivos temporários
+*.bak
+*.tmp
+~$*
+
+# Arquivos do sistema
+Thumbs.db
+desktop.ini
